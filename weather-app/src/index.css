@@ -1,0 +1,159 @@
+:root {
+  /* Primary Colors */
+  --primary-color: #00bfff;
+  --accent-color: #00d4ff;
+  --primary-color-transparent: rgba(0, 191, 255, 0.1);
+  --accent-color-transparent: rgba(0, 212, 255, 0.1);
+
+  /* Dark Mode */
+  --bg-primary-dark: #0a3a66;
+  --bg-secondary-dark: #1a5a99;
+  --card-bg-dark: rgba(15, 70, 120, 0.6);
+  --card-gradient-end-dark: rgba(30, 100, 150, 0.1);
+  --navbar-bg-dark: rgba(10, 58, 102, 0.9);
+  --footer-bg-dark: rgba(5, 30, 60, 0.95);
+  --text-primary-dark: #f0f9ff;
+  --text-secondary-dark: #b3d9f2;
+  --text-tertiary-dark: #7fa8c7;
+  --border-color-dark: rgba(100, 160, 200, 0.2);
+  --button-bg-dark: rgba(20, 90, 140, 0.4);
+  --button-hover-bg-dark: rgba(30, 110, 160, 0.6);
+  --shadow-sm-dark: rgba(0, 20, 50, 0.3);
+  --shadow-md-dark: rgba(0, 20, 50, 0.5);
+  --hero-gradient-start-dark: linear-gradient(135deg, #1a5a99, #0a3a66);
+  --hero-gradient-end-dark: linear-gradient(135deg, #1a5a99, #0a3a66);
+  --section-gradient-start-dark: rgba(10, 58, 102, 0.5);
+  --section-gradient-end-dark: rgba(26, 90, 153, 0.5);
+  --skeleton-start-dark: #2a7ab8;
+  --skeleton-end-dark: #4a9fd8;
+  --error-color-dark: #ff6b6b;
+  --error-bg-dark: rgba(255, 107, 107, 0.1);
+
+  /* Light Mode */
+  --bg-primary-light: #ffffff;
+  --bg-secondary-light: #f8fafc;
+  --card-bg-light: rgba(255, 255, 255, 0.8);
+  --card-gradient-end-light: rgba(226, 232, 240, 0.3);
+  --navbar-bg-light: rgba(255, 255, 255, 0.9);
+  --footer-bg-light: rgba(248, 250, 252, 0.95);
+  --text-primary-light: #1e293b;
+  --text-secondary-light: #475569;
+  --text-tertiary-light: #94a3b8;
+  --border-color-light: rgba(15, 23, 42, 0.1);
+  --button-bg-light: rgba(226, 232, 240, 0.5);
+  --button-hover-bg-light: rgba(226, 232, 240, 0.8);
+  --shadow-sm-light: rgba(0, 0, 0, 0.05);
+  --shadow-md-light: rgba(0, 0, 0, 0.1);
+  --hero-gradient-start-light: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  --hero-gradient-end-light: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  --section-gradient-start-light: rgba(240, 249, 255, 0.5);
+  --section-gradient-end-light: rgba(224, 242, 254, 0.5);
+  --skeleton-start-light: #e2e8f0;
+  --skeleton-end-light: #cbd5e1;
+  --error-color-light: #dc2626;
+  --error-bg-light: rgba(220, 38, 38, 0.1);
+
+  /* Default to dark mode */
+  --bg-primary: var(--bg-primary-dark);
+  --bg-secondary: var(--bg-secondary-dark);
+  --card-bg: var(--card-bg-dark);
+  --card-gradient-end: var(--card-gradient-end-dark);
+  --navbar-bg: var(--navbar-bg-dark);
+  --footer-bg: var(--footer-bg-dark);
+  --text-primary: var(--text-primary-dark);
+  --text-secondary: var(--text-secondary-dark);
+  --text-tertiary: var(--text-tertiary-dark);
+  --border-color: var(--border-color-dark);
+  --button-bg: var(--button-bg-dark);
+  --button-hover-bg: var(--button-hover-bg-dark);
+  --shadow-sm: var(--shadow-sm-dark);
+  --shadow-md: var(--shadow-md-dark);
+  --hero-gradient-start: linear-gradient(135deg, #1e293b, #0f172a);
+  --hero-gradient-end: linear-gradient(135deg, #1e293b, #0f172a);
+  --section-gradient-start: var(--section-gradient-start-dark);
+  --section-gradient-end: var(--section-gradient-end-dark);
+  --skeleton-start: var(--skeleton-start-dark);
+  --skeleton-end: var(--skeleton-end-dark);
+  --error-color: var(--error-color-dark);
+  --error-bg: var(--error-bg-dark);
+}
+
+[data-theme='light'] {
+  --bg-primary: var(--bg-primary-light);
+  --bg-secondary: var(--bg-secondary-light);
+  --card-bg: var(--card-bg-light);
+  --card-gradient-end: var(--card-gradient-end-light);
+  --navbar-bg: var(--navbar-bg-light);
+  --footer-bg: var(--footer-bg-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-tertiary: var(--text-tertiary-light);
+  --border-color: var(--border-color-light);
+  --button-bg: var(--button-bg-light);
+  --button-hover-bg: var(--button-hover-bg-light);
+  --shadow-sm: var(--shadow-sm-light);
+  --shadow-md: var(--shadow-md-light);
+  --hero-gradient-start: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  --hero-gradient-end: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  --section-gradient-start: var(--section-gradient-start-light);
+  --section-gradient-end: var(--section-gradient-end-light);
+  --skeleton-start: var(--skeleton-start-light);
+  --skeleton-end: var(--skeleton-end-light);
+  --error-color: var(--error-color-light);
+  --error-bg: var(--error-bg-light);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}

@@ -1,0 +1,183 @@
+.forecast {
+  padding: 2rem 1.5rem;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem 0;
+  color: var(--text-primary);
+  animation: slideInLeft 0.6s ease-out 0.2s both;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.cardsWrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.5rem;
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar styling */
+.cardsWrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.cardsWrapper::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-radius: 10px;
+}
+
+.cardsWrapper::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+.cardsWrapper::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+.cardsContainer {
+  display: flex;
+  gap: 1rem;
+  padding: 0 0.25rem;
+  min-width: min-content;
+}
+
+.forecastCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  min-width: 140px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  animation: slideInUp 0.6s ease-out 0.3s both;
+}
+
+.forecastCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px var(--shadow-md);
+  border-color: var(--primary-color);
+  background: var(--button-hover-bg);
+}
+
+.date {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  margin: 0.5rem auto;
+  transition: transform 0.3s ease;
+}
+
+.forecastCard:hover .icon {
+  transform: scale(1.1);
+}
+
+.condition {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 500;
+  min-height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tempRange {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.tempHigh {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--primary-color);
+}
+
+.tempLow {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.loadingText,
+.errorText {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 2rem;
+}
+
+.errorText {
+  color: var(--error-color);
+}
+
+@media (max-width: 768px) {
+  .forecast {
+    padding: 1.5rem 1rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.25rem;
+  }
+
+  .forecastCard {
+    min-width: 120px;
+    padding: 1rem;
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cardsContainer {
+    gap: 0.75rem;
+  }
+
+  .forecastCard {
+    min-width: 100px;
+    padding: 0.75rem;
+  }
+
+  .icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .condition {
+    font-size: 0.8rem;
+    min-height: 1.5rem;
+  }
+}
